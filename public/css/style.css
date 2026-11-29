@@ -205,3 +205,49 @@ body {
     opacity: 1;
     border-bottom: 2px solid black;
 }
+
+@media (max-width: 576px) {
+    .listing-card {
+        width: 100%;
+    }
+}
+
+
+/* Mobile Navbar Responsive */
+
+@media (max-width: 767px) {
+    .navbar {
+        height: auto;
+        min-height: 5rem;
+    }
+    .navbar .container-fluid {
+        flex-wrap: wrap;
+    }
+    .navbar-collapse {
+        flex-basis: 100%;
+        width: 100%;
+        background-color: white;
+        padding: 0.5rem 0;
+    }
+    .navbar-collapse .navbar-nav {
+        width: 100%;
+    }
+    .navbar-collapse .nav-link {
+        padding: 0.6rem 0.75rem;
+    }
+    .navbar-collapse form {
+        width: 100%;
+    }
+    .search-inp {
+        min-width: 0;
+    }
+}
+
+
+/* Keep all 5 rating stars in one line */
+
+.starability-slot {
+    display: flex;
+    flex-wrap: nowrap;
+    width: max-content;
+}

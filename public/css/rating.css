@@ -197,3 +197,12 @@ screen and (min-resolution: 192dpi) {
     -webkit-transition: background-position .7s;
     transition: background-position .7s;
 }
+
+
+/* Fix: Keep all 5 rating stars in one line */
+
+.starability-slot {
+    width: 170px;
+    min-width: 170px;
+    white-space: nowrap;
+}
