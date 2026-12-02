@@ -1,8 +1,9 @@
 # 🌍 Wanderlust – Discover Your Next Stay
 
 Wanderlust is a full-stack travel accommodation platform where users can explore unique stays, discover destinations, and share their travel experiences through reviews.
+## 🌐 Live Demo
 
-🔗 **Live Demo:** https://wanderlust-pwn7.onrender.com/listings
+[Click here to explore Wanderlust](https://wanderlust-pwn7.onrender.com/listings)
 
 ## ✨ Features
 
@@ -112,8 +113,9 @@ wanderlust/
 ## 🌐 Deployment
 
 The application is deployed on Render and uses MongoDB Atlas for cloud database storage.
+## 🌐 Live Demo
 
-**Live Application:** https://wanderlust-pwn7.onrender.com/listings
+[Click here to explore Wanderlust](https://wanderlust-pwn7.onrender.com/listings)
 
 ## 👩‍💻 Author
 
